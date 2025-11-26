@@ -1,0 +1,7 @@
+node_modules/
+*.xlsx
+*.env
+osm_success_cache.json
+osm_failed_cache.json
+google_success_cache.json
+google_failed_cache.json
